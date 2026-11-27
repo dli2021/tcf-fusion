@@ -1,0 +1,30 @@
+\begin{table}[t]
+\footnotesize
+\caption{Ablations (difference from the full operator in parentheses) and
+sensitivity ranges, mean over five seeds, at the same adjudication pool as
+\cref{tab:main}. Rows that are undefined for a single-attribute corpus are
+marked n/a. Unlike the endpoint rows of \cref{tab:main}, the fixed-exponent rows here still cross-fit the posterior summary, which is why the two tables differ on those rows.}
+\label{tab:ablation}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Variant & \textsc{Flight} & \textsc{Stock} & \textsc{Book} \\
+\midrule
+\TCF{} (full) & 0.940 & 0.938 & 0.661 \\
+fixed $p=1$ (voting end) & 0.933\,\tiny{(-0.007)} & 0.801\,\tiny{(-0.137)} & 0.560\,\tiny{(-0.101)} \\
+fixed $p=\infty$ (authority end) & 0.936\,\tiny{(-0.004)} & 0.912\,\tiny{(-0.026)} & 0.677\,\tiny{(+0.016)} \\
+one exponent for all attributes & 0.937\,\tiny{(-0.003)} & 0.932\,\tiny{(-0.006)} & n/a \\
+trust per source, not per (source, attribute) & 0.933\,\tiny{(-0.007)} & 0.757\,\tiny{(-0.181)} & n/a \\
+no summary cross-fit, forced mean & 0.940\,\tiny{(+0.000)} & 0.936\,\tiny{(-0.002)} & 0.683\,\tiny{(+0.021)} \\
+no summary cross-fit, forced LCB & 0.940\,\tiny{(+0.000)} & 0.938\,\tiny{(+0.000)} & 0.653\,\tiny{(-0.008)} \\
+borrow across attributes, $\kappa=2$ & 0.941\,\tiny{(+0.001)} & 0.927\,\tiny{(-0.011)} & n/a \\
+borrow across attributes, $\kappa=8$ & 0.942\,\tiny{(+0.002)} & 0.924\,\tiny{(-0.014)} & n/a \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Sensitivity: accuracy range over the swept values}} \\
+prior $a_0=b_0\in\{0.5,1,2,5,10\}$ & 0.939--0.941 & 0.933--0.938 & 0.653--0.675 \\
+attribute borrowing $\kappa\in\{0,1,2,4,8\}$ & 0.940--0.942 & 0.924--0.938 & n/a \\
+credible level $\delta\in\{0.01,0.05,0.1,0.25\}$ & 0.940--0.943 & 0.927--0.938 & 0.648--0.672 \\
+cross-fitting folds $K\in\{2,3,5,10\}$ & 0.935--0.940 & 0.936--0.939 & 0.661--0.685 \\
+\bottomrule
+\end{tabular}
+\end{table}

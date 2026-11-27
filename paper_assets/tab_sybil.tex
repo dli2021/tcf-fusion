@@ -1,0 +1,29 @@
+\begin{table*}[t]
+\footnotesize
+\caption{Duplicated sources on \textsc{Flight}: one middling source is copied
+into $k$ identities. Columns with a percentage use imperfect copies, each copied
+claim keeping the original value with that probability and otherwise taking the
+value of another random claim on the same fact. In the bottom rows the copies
+appear only after trust and exponents were fitted, so they have no adjudication
+history and enter with the prior mean, or, for cautious entry, with the prior's
+$5\%$ lower credible bound. GBDT-Fuse was run at $k=1$ and $k=64$ only. Accuracy at
+$B=200$, mean of three seeds.}
+\label{tab:sybil}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Method & $k{=}1$ & $k{=}4$ & $k{=}16$ & $k{=}64$ & $k{=}64$, 70\% & $k{=}64$, 50\% \\
+\midrule
+Voting & 0.790 & 0.709 & 0.645 & 0.645 & 0.645 & 0.646 \\
+WeightedVote (per attribute) & 0.933 & 0.919 & 0.810 & 0.782 & 0.687 & 0.678 \\
+GBDT-Fuse & 0.943 & n/a & n/a & 0.943 & 0.942 & 0.944 \\
+\midrule
+\quad $p=1$ (voting end) & 0.932 & 0.917 & 0.804 & 0.745 & 0.658 & 0.665 \\
+\quad $p=\infty$ (authority end) & 0.936 & 0.936 & 0.936 & 0.936 & 0.933 & 0.923 \\
+\textbf{\TCF{} (cross-fitted $p$)} & 0.940 & 0.941 & 0.939 & 0.940 & 0.939 & 0.942 \\
+\midrule
+\quad copies unseen at fitting & 0.940 & 0.941 & 0.936 & 0.913 & 0.923 & 0.928 \\
+\quad unseen, cautious entry & 0.940 & 0.940 & 0.940 & 0.941 & 0.940 & 0.940 \\
+\bottomrule
+\end{tabular}
+\end{table*}

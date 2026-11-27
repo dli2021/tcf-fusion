@@ -1,0 +1,126 @@
+dataset,seed,variant,acc
+flight,0,TCF (full),0.944461797963391
+flight,0,fixed p = 1,0.9341538077091271
+flight,0,fixed p = inf,0.938027113138002
+flight,0,one exponent for all attributes,0.9457112513275442
+flight,0,trust per source only,0.9433372899356532
+flight,0,no summary cross-fit (mean),0.944461797963391
+flight,0,no summary cross-fit (LCB),0.9447116886362216
+flight,0,borrow across attributes (kappa = 2),0.943899543949522
+flight,0,borrow across attributes (kappa = 8),0.9510214281251952
+flight,1,TCF (full),0.9412132192165928
+flight,1,fixed p = 1,0.9352783157368652
+flight,1,fixed p = inf,0.9280314862247768
+flight,1,one exponent for all attributes,0.9350908977322422
+flight,1,trust per source only,0.9357780970825264
+flight,1,no summary cross-fit (mean),0.9412132192165928
+flight,1,no summary cross-fit (LCB),0.9417754732304616
+flight,1,borrow across attributes (kappa = 2),0.943212344599238
+flight,1,borrow across attributes (kappa = 8),0.943899543949522
+flight,2,TCF (full),0.934403698381958
+flight,2,fixed p = 1,0.926719560192416
+flight,2,fixed p = inf,0.9419628912350848
+flight,2,one exponent for all attributes,0.9300306116074216
+flight,2,trust per source only,0.9272818142062847
+flight,2,no summary cross-fit (mean),0.934403698381958
+flight,2,no summary cross-fit (LCB),0.9339039170362966
+flight,2,borrow across attributes (kappa = 2),0.9315924283126132
+flight,2,borrow across attributes (kappa = 8),0.9307802836259136
+flight,3,TCF (full),0.9433372899356532
+flight,3,fixed p = 1,0.9350284250640344
+flight,3,fixed p = inf,0.9357780970825264
+flight,3,one exponent for all attributes,0.9357780970825264
+flight,3,trust per source only,0.9433997626038608
+flight,3,no summary cross-fit (mean),0.9433372899356532
+flight,3,no summary cross-fit (LCB),0.942462672580746
+flight,3,borrow across attributes (kappa = 2),0.9428375085899918
+flight,3,borrow across attributes (kappa = 8),0.9484600487286812
+flight,4,TCF (full),0.9362778784281875
+flight,4,fixed p = 1,0.9315924283126132
+flight,4,fixed p = inf,0.9352158430686576
+flight,4,one exponent for all attributes,0.9362778784281875
+flight,4,trust per source only,0.9158493159242832
+flight,4,no summary cross-fit (mean),0.9362778784281875
+flight,4,no summary cross-fit (LCB),0.9382145311426252
+flight,4,borrow across attributes (kappa = 2),0.943524707940276
+flight,4,borrow across attributes (kappa = 8),0.9374023864559256
+stock,0,TCF (full),0.9357276739827076
+stock,0,fixed p = 1,0.800532075699861
+stock,0,fixed p = inf,0.923816433883548
+stock,0,one exponent for all attributes,0.9216397605659352
+stock,0,trust per source only,0.7519197049398392
+stock,0,no summary cross-fit (mean),0.9357276739827076
+stock,0,no summary cross-fit (LCB),0.9357276739827076
+stock,0,borrow across attributes (kappa = 2),0.9333091480742488
+stock,0,borrow across attributes (kappa = 8),0.9365136949029568
+stock,1,TCF (full),0.935909063425842
+stock,1,fixed p = 1,0.8026482858697623
+stock,1,fixed p = inf,0.8914686498579116
+stock,1,one exponent for all attributes,0.9357276739827076
+stock,1,trust per source only,0.7888626881915473
+stock,1,no summary cross-fit (mean),0.9220630025999154
+stock,1,no summary cross-fit (LCB),0.935909063425842
+stock,1,borrow across attributes (kappa = 2),0.8931011548461213
+stock,1,borrow across attributes (kappa = 8),0.8924965233690066
+stock,2,TCF (full),0.9391740734022612
+stock,2,fixed p = 1,0.8010762440292641
+stock,2,fixed p = inf,0.9141423302497128
+stock,2,one exponent for all attributes,0.937964810448032
+stock,2,trust per source only,0.7535522099280488
+stock,2,no summary cross-fit (mean),0.9391740734022612
+stock,2,no summary cross-fit (LCB),0.9392949996976844
+stock,2,borrow across attributes (kappa = 2),0.9362113791643992
+stock,2,borrow across attributes (kappa = 8),0.9279883910756394
+stock,3,TCF (full),0.938871757663704
+stock,3,fixed p = 1,0.8010762440292641
+stock,3,fixed p = inf,0.9164399298627488
+stock,3,one exponent for all attributes,0.9227885603724528
+stock,3,trust per source only,0.6996795453171292
+stock,3,no summary cross-fit (mean),0.938871757663704
+stock,3,no summary cross-fit (LCB),0.938871757663704
+stock,3,borrow across attributes (kappa = 2),0.9325835903017112
+stock,3,borrow across attributes (kappa = 8),0.9358486002781304
+stock,4,TCF (full),0.9417135256061432
+stock,4,fixed p = 1,0.799383275893343
+stock,4,fixed p = inf,0.9166213193058832
+stock,4,one exponent for all attributes,0.9417135256061432
+stock,4,trust per source only,0.7933974242699074
+stock,4,no summary cross-fit (mean),0.9432251042989298
+stock,4,no summary cross-fit (LCB),0.9417135256061432
+stock,4,borrow across attributes (kappa = 2),0.9416530624584316
+stock,4,borrow across attributes (kappa = 8),0.9290162645867344
+book,0,TCF (full),0.5866666666666667
+book,0,fixed p = 1,0.5866666666666667
+book,0,fixed p = inf,0.64
+book,0,no summary cross-fit (mean),0.68
+book,0,no summary cross-fit (LCB),0.5866666666666667
+book,0,borrow across attributes (kappa = 2),0.5733333333333334
+book,0,borrow across attributes (kappa = 8),0.68
+book,1,TCF (full),0.6933333333333334
+book,1,fixed p = 1,0.4666666666666667
+book,1,fixed p = inf,0.6933333333333334
+book,1,no summary cross-fit (mean),0.6933333333333334
+book,1,no summary cross-fit (LCB),0.6933333333333334
+book,1,borrow across attributes (kappa = 2),0.6933333333333334
+book,1,borrow across attributes (kappa = 8),0.6933333333333334
+book,2,TCF (full),0.6933333333333334
+book,2,fixed p = 1,0.6
+book,2,fixed p = inf,0.6933333333333334
+book,2,no summary cross-fit (mean),0.6933333333333334
+book,2,no summary cross-fit (LCB),0.6933333333333334
+book,2,borrow across attributes (kappa = 2),0.6933333333333334
+book,2,borrow across attributes (kappa = 8),0.6933333333333334
+book,3,TCF (full),0.64
+book,3,fixed p = 1,0.6533333333333333
+book,3,fixed p = inf,0.6533333333333333
+book,3,no summary cross-fit (mean),0.6533333333333333
+book,3,no summary cross-fit (LCB),0.64
+book,3,borrow across attributes (kappa = 2),0.64
+book,3,borrow across attributes (kappa = 8),0.6533333333333333
+book,4,TCF (full),0.6933333333333334
+book,4,fixed p = 1,0.4933333333333333
+book,4,fixed p = inf,0.7066666666666667
+book,4,no summary cross-fit (mean),0.6933333333333334
+book,4,no summary cross-fit (LCB),0.6533333333333333
+book,4,borrow across attributes (kappa = 2),0.6933333333333334
+book,4,borrow across attributes (kappa = 8),0.6933333333333334

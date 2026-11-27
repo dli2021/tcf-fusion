@@ -1,0 +1,20 @@
+\begin{table}[t]
+\footnotesize
+\caption{Fusion throughput on the real web product-offer corpus (no
+replication) and partition scaling of the same pass on eight cores of one host.
+Times are the median of three runs; partition times are the critical (slowest)
+shard.}
+\label{tab:scale}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Claims (M) & 1.0 & 2.0 & 5.0 & 9.0 \\
+Time (s) & 0.05 & 0.10 & 0.30 & 0.53 \\
+Throughput (M claims/s) & 20.8 & 19.9 & 16.6 & 16.9 \\
+\midrule
+Partitions & 1 & 2 & 4 & 8 \\
+Critical time (s) & 0.66 & 0.32 & 0.24 & 0.11 \\
+Speedup & 1.00$\times$ & 2.03$\times$ & 2.81$\times$ & 5.86$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}

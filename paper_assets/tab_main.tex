@@ -1,0 +1,41 @@
+\begin{table*}[t]
+\footnotesize
+\caption{Accuracy on held-out gold facts (mean $\pm$ s.d.\ over five seeds) and
+single-threaded fusion time. Every method receives the same adjudication pool
+($B=200$; $B=25$ on \textsc{Book}), which the iterative baselines use by
+clamping the adjudicated facts inside their fixed-point iteration. The three
+\TCF{} endpoint rows fix the posterior mean. Strongest baseline per corpus:
+\textsc{Flight} GBDT-Fuse, \textsc{Stock} GBDT-Fuse, \textsc{Book} SourcePriority. \TCF{} against it, paired bootstrap resampling whole entities (5000
+resamples, 95\% interval): \textsc{Flight} $\Delta=-0.002$ $[-0.005,+0.001]$, $p=0.13$, \textsc{Stock} $\Delta=+0.005$ $[+0.003,+0.007]$, $p<0.001$, \textsc{Book} $\Delta=-0.013$ $[-0.043,+0.019]$, $p=0.43$.}
+\label{tab:main}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}l ccc ccc@{}}
+\toprule
+& \multicolumn{3}{c}{Accuracy} & \multicolumn{3}{c}{Fusion time (s)} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & \textsc{Flight} & \textsc{Stock} & \textsc{Book}
+       & \textsc{Flight} & \textsc{Stock} & \textsc{Book} \\
+\midrule
+Voting & 0.791\,\tiny{$\pm$0.000} & 0.729\,\tiny{$\pm$0.000} & 0.389\,\tiny{$\pm$0.021} & 0.03 & 0.05 & $<$0.01 \\
+TruthFinder & 0.814\,\tiny{$\pm$0.003} & 0.726\,\tiny{$\pm$0.000} & 0.405\,\tiny{$\pm$0.025} & 0.87 & 1.52 & 0.01 \\
+Accu & 0.774\,\tiny{$\pm$0.000} & 0.728\,\tiny{$\pm$0.000} & 0.403\,\tiny{$\pm$0.021} & 0.93 & 0.58 & 0.02 \\
+PopAccu & 0.645\,\tiny{$\pm$0.000} & 0.728\,\tiny{$\pm$0.000} & 0.403\,\tiny{$\pm$0.021} & 0.67 & 0.88 & 0.02 \\
+Investment & 0.585\,\tiny{$\pm$0.000} & 0.724\,\tiny{$\pm$0.000} & 0.211\,\tiny{$\pm$0.010} & 1.16 & 3.91 & $<$0.01 \\
+PooledInvest & 0.686\,\tiny{$\pm$0.000} & 0.727\,\tiny{$\pm$0.000} & 0.525\,\tiny{$\pm$0.018} & 1.47 & 4.42 & 0.01 \\
+3-Estimates & 0.819\,\tiny{$\pm$0.000} & 0.728\,\tiny{$\pm$0.000} & 0.525\,\tiny{$\pm$0.014} & 3.95 & 12.26 & 0.02 \\
+CRH & 0.753\,\tiny{$\pm$0.000} & 0.728\,\tiny{$\pm$0.000} & 0.427\,\tiny{$\pm$0.022} & 0.64 & 0.67 & $<$0.01 \\
+CATD & 0.645\,\tiny{$\pm$0.000} & 0.726\,\tiny{$\pm$0.000} & 0.571\,\tiny{$\pm$0.036} & 0.47 & 1.66 & $<$0.01 \\
+\midrule
+SourcePriority & 0.929\,\tiny{$\pm$0.014} & 0.803\,\tiny{$\pm$0.009} & 0.675\,\tiny{$\pm$0.020} & 0.04 & 0.08 & $<$0.01 \\
+WeightedVote (per source) & 0.903\,\tiny{$\pm$0.003} & 0.728\,\tiny{$\pm$0.000} & 0.557\,\tiny{$\pm$0.063} & 0.03 & 0.08 & $<$0.01 \\
+WeightedVote (per attribute) & 0.933\,\tiny{$\pm$0.002} & 0.799\,\tiny{$\pm$0.005} & 0.557\,\tiny{$\pm$0.063} & 0.04 & 0.11 & $<$0.01 \\
+LogOdds-Vote (naive Bayes) & 0.930\,\tiny{$\pm$0.003} & 0.787\,\tiny{$\pm$0.018} & 0.621\,\tiny{$\pm$0.022} & 0.10 & 0.31 & $<$0.01 \\
+GBDT-Fuse & 0.942\,\tiny{$\pm$0.009} & 0.933\,\tiny{$\pm$0.003} & 0.669\,\tiny{$\pm$0.016} & 1.96 & 5.08 & 0.12 \\
+\midrule
+\quad no adjudication ($B=0$) & 0.789\,\tiny{$\pm$0.000} & 0.728\,\tiny{$\pm$0.000} & 0.416\,\tiny{$\pm$0.021} & 0.27 & 0.76 & $<$0.01 \\
+\quad $p=1$ (voting end) & 0.933\,\tiny{$\pm$0.003} & 0.796\,\tiny{$\pm$0.010} & 0.520\,\tiny{$\pm$0.056} & 0.10 & 0.27 & $<$0.01 \\
+\quad $p=\infty$ (authority end) & 0.936\,\tiny{$\pm$0.005} & 0.912\,\tiny{$\pm$0.011} & 0.680\,\tiny{$\pm$0.022} & 0.09 & 0.24 & $<$0.01 \\
+\textbf{\TCF{} (cross-fitted $p$)} & 0.940\,\tiny{$\pm$0.004} & 0.938\,\tiny{$\pm$0.002} & 0.661\,\tiny{$\pm$0.043} & 0.46 & 1.13 & 0.03 \\
+\bottomrule
+\end{tabular}
+\end{table*}

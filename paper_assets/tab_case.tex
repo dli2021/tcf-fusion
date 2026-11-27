@@ -1,0 +1,17 @@
+\begin{table}[t]
+\footnotesize
+\caption{Learned trust (posterior mean, $B=200$, five seeds) for \textsc{Flight} sites, anonymized. Columns are scheduled and actual departure and arrival and the two gates. Reliability is an attribute-level property: the median source varies by 0.45 between its best and worst attribute and 60\% of sources vary by more than $0.4$. $^{\dagger}$ marks a site whose trust vector is numerically identical to $S_1$, consistent with a mirror.}
+\label{tab:case}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccccccr@{}}
+\toprule
+Site & s.dep & s.arr & d.gate & a.gate & a.dep & a.arr & spread & claims \\
+\midrule
+$S_1$ & 0.93 & 0.08 & 0.90 & 0.87 & 0.12 & 0.07 & 0.85 & 119\,K \\
+$S_2$ & 0.92 & 0.87 & 0.50 & 0.50 & 0.06 & 0.08 & 0.85 & 100\,K \\
+$S_3$ & 0.91 & 0.87 & 0.55 & 0.35 & 0.07 & 0.55 & 0.84 & 124\,K \\
+$S_4$\,$^{\dagger}$ & 0.93 & 0.08 & 0.90 & 0.87 & 0.12 & 0.07 & 0.85 & 119\,K \\
+$S_5$ & 0.52 & 0.54 & 0.54 & 0.51 & 0.50 & 0.50 & 0.04 & 1\,K \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,28 @@
+\begin{table}[t]
+\footnotesize
+\caption{How a fact-level budget $B$ covers the (source, attribute) cells that
+touch gold facts (mean over five seeds): share of cells with at least one and at
+least five adjudicated outcomes, median outcomes per cell, share of test claims
+coming from a cell never adjudicated, and attributes with their own exponent
+(at least $25$ adjudicated facts).}
+\label{tab:coverage}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Corpus & $B$ & $n_{s,j}{\ge}1$ & $n_{s,j}{\ge}5$ & median & unseen & own $p$ \\
+\midrule
+\textsc{Flight} & 10 & 54\% & 0\% & 0.4 & 33.9\% & 0.0/6 \\
+ & 50 & 86\% & 48\% & 4.2 & 2.1\% & 0.0/6 \\
+ & 200 & 95\% & 85\% & 18.6 & 0.2\% & 5.6/6 \\
+ & 800 & 99\% & 92\% & 77.6 & 0.0\% & 6.0/6 \\
+\midrule
+\textsc{Stock} & 10 & 72\% & 0\% & 1.0 & 27.9\% & 0.0/8 \\
+ & 50 & 97\% & 71\% & 5.8 & 2.6\% & 0.0/8 \\
+ & 200 & 100\% & 100\% & 23.4 & 0.0\% & 4.6/8 \\
+ & 800 & 100\% & 100\% & 98.2 & 0.0\% & 8.0/8 \\
+\midrule
+\textsc{Book} & 10 & 30\% & 6\% & 0.0 & 17.9\% & 0.0/1 \\
+ & 25 & 49\% & 14\% & 0.2 & 10.6\% & 1.0/1 \\
+\bottomrule
+\end{tabular}
+\end{table}

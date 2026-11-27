@@ -1,0 +1,54 @@
+{
+ "flight": {
+  "TCF": {
+   "macro": 0.9387112101230528,
+   "worst": 0.8847161572052402,
+   "worst_attr": "act_dep",
+   "best": 0.9828722898117311
+  },
+  "GBDT-Fuse": {
+   "macro": 0.9407310529477876,
+   "worst": 0.873216885007278,
+   "worst_attr": "act_dep",
+   "best": 0.9881495607164749
+  },
+  "WeightedVote-a": {
+   "macro": 0.9300985085966652,
+   "worst": 0.8757716701902748,
+   "worst_attr": "dep_gate",
+   "best": 0.9885135594372324
+  },
+  "Voting": {
+   "macro": 0.7890137318504152,
+   "worst": 0.21535662299854438,
+   "worst_attr": "act_dep",
+   "best": 0.9878771368248995
+  }
+ },
+ "stock": {
+  "TCF": {
+   "macro": 0.9383423477708563,
+   "worst": 0.6265315967197299,
+   "worst_attr": "volume",
+   "best": 1.0
+  },
+  "GBDT-Fuse": {
+   "macro": 0.9333103283723427,
+   "worst": 0.6020260492040521,
+   "worst_attr": "volume",
+   "best": 0.9971078762171021
+  },
+  "WeightedVote-a": {
+   "macro": 0.7984795891415464,
+   "worst": 0.4782229120186245,
+   "worst_attr": "change_pct",
+   "best": 1.0
+  },
+  "Voting": {
+   "macro": 0.7283147372999779,
+   "worst": 0.07621804148576941,
+   "worst_attr": "volume",
+   "best": 1.0
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "flight": "UA-1500-IAH-GUA",
+ "day": "2011-12-12",
+ "attr": "act_arr",
+ "p": "16",
+ "rows": [
+  {
+   "value": "11:45",
+   "sites": "flights, businesstravellogue, flylouisville (0.88)",
+   "n": 3,
+   "w1": 2.64,
+   "w2": 2.3232,
+   "wsel": 0.3880109742962973,
+   "gold": true
+  },
+  {
+   "value": "12:07",
+   "sites": "flightview, panynj, gofox, foxbusiness, allegiantair (0.57); usatoday (0.47); flightarrival (0.24); boston (0.08)",
+   "n": 8,
+   "w1": 3.6399999999999997,
+   "w2": 1.9093999999999998,
+   "wsel": 0.0006264927476251856,
+   "gold": false
+  }
+ ],
+ "caption": "One conflict from \textsc{Flight}: the actual arrival time of United flight 1500 (Houston to Guatemala City) on 12 December 2011, after canonicalization; $n$ counts the claiming sites."
+}

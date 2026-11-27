@@ -1,0 +1,20 @@
+\begin{table}[t]
+\footnotesize
+\caption{Corpora. Sources that supply the ground truth are removed from the
+fusion input. Claims are (source, fact) pairs surviving canonicalization. Gold
+facts are the facts with an external label; Ceiling is the fraction of them whose
+true value is claimed by at least one fused source, an upper bound on the
+accuracy of any method that publishes a claimed value.}
+\label{tab:corpora}
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lrrrrrrrl@{}}
+\toprule
+Corpus & Src. & Facts & Claims & Attr. & Days & Gold & Ceiling & Gold origin \\
+\midrule
+Flight & 35 & 205{,}206 & 2.59\,M & 6 & 31 & 16{,}207 & 0.965 & airlines \\
+Stock & 54 & 168{,}000 & 7.55\,M & 8 & 21 & 16{,}739 & 0.972 & nasdaq.com \\
+Book & 877 & 1{,}263 & 24{,}304 & 1 & 1 & 100 & 0.850 & book covers \\
+Wdc & 163{,}475 & 8.86\,M & 8.98\,M & 4 & 1 & n/a & n/a & none \\
+\bottomrule
+\end{tabular}
+\end{table}
